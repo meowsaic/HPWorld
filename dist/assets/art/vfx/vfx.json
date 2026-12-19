@@ -1,0 +1,171 @@
+{
+  "image": "vfx.png",
+  "palette": "Apollo-46",
+  "meta": {
+    "atlasSize": {
+      "w": 256,
+      "h": 64
+    },
+    "anchor": "center",
+    "anchorNote": "fx anchored at frame centre unless noted"
+  },
+  "animations": {
+    "impedimenta": {
+      "frames": [
+        "impedimenta_0",
+        "impedimenta_1",
+        "impedimenta_2",
+        "impedimenta_3"
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    "ember": {
+      "frames": [
+        "ember_0",
+        "ember_1"
+      ],
+      "fps": 10,
+      "loop": true,
+      "anchor": {
+        "x": 9,
+        "y": 8
+      }
+    },
+    "hit": {
+      "frames": [
+        "hit_0",
+        "hit_1",
+        "hit_2"
+      ],
+      "fps": 16,
+      "loop": false,
+      "anchor": {
+        "x": 16,
+        "y": 16
+      }
+    },
+    "dust": {
+      "frames": [
+        "dust_0",
+        "dust_1",
+        "dust_2"
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": {
+        "x": 16,
+        "y": 26
+      }
+    },
+    "heal": {
+      "frames": [
+        "heal_0",
+        "heal_1",
+        "heal_2"
+      ],
+      "fps": 12,
+      "loop": false,
+      "anchor": {
+        "x": 16,
+        "y": 16
+      }
+    }
+  },
+  "frames": {
+    "impedimenta_0": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "impedimenta_1": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "impedimenta_2": {
+      "x": 64,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "impedimenta_3": {
+      "x": 96,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "ember_0": {
+      "x": 160,
+      "y": 32,
+      "w": 16,
+      "h": 16
+    },
+    "ember_1": {
+      "x": 176,
+      "y": 32,
+      "w": 16,
+      "h": 16
+    },
+    "hit_0": {
+      "x": 128,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "dust_0": {
+      "x": 160,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "heal_0": {
+      "x": 192,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "hit_1": {
+      "x": 224,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "dust_1": {
+      "x": 0,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "heal_1": {
+      "x": 32,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "hit_2": {
+      "x": 64,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "dust_2": {
+      "x": 96,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "heal_2": {
+      "x": 128,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    }
+  }
+}

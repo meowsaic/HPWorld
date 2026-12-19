@@ -1,0 +1,134 @@
+{
+  "image": "tiles_storeroom.png",
+  "tileSize": 32,
+  "columns": 10,
+  "anchor": "top-left",
+  "anchorNote": "tile origin at top-left; grid 32x32; place at multiples of 32",
+  "scene": "old_storeroom",
+  "baseColor": "#341c27",
+  "palette": "Apollo-46",
+  "description": "Old potions storeroom: warm brown stone, worn wooden floor, timber beams",
+  "frames": {
+    "floor_wood_a": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "floor_wood_b": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "floor_wood_c": {
+      "x": 64,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "floor_fill_a": {
+      "x": 96,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "scorch_a": {
+      "x": 128,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "scorch_b": {
+      "x": 160,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "paper_scrap": {
+      "x": 192,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "wall_a": {
+      "x": 224,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "wall_b": {
+      "x": 256,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "wall_c": {
+      "x": 288,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "wall_crack": {
+      "x": 0,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "wall_scorch_a": {
+      "x": 32,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "wall_scorch_b": {
+      "x": 64,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "wall_base": {
+      "x": 96,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "door_frame_l": {
+      "x": 128,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "door_frame_r": {
+      "x": 160,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "door_top": {
+      "x": 192,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "beam_a": {
+      "x": 224,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "beam_b": {
+      "x": 256,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "beam_end": {
+      "x": 288,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    }
+  },
+  "transparentTiles": []
+}

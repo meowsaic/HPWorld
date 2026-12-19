@@ -1,0 +1,152 @@
+{
+  "image": "ui.png",
+  "palette": "Apollo-46",
+  "meta": {
+    "atlasSize": {
+      "w": 640,
+      "h": 788
+    },
+    "scale": 1,
+    "logicalResolution": {
+      "w": 640,
+      "h": 320
+    },
+    "anchor": "top-left",
+    "nineSliceHint": {
+      "dialogue_box": {
+        "corner": 12
+      },
+      "notice_panel": {
+        "corner": 20
+      },
+      "ending_panel": {
+        "corner": 20
+      },
+      "name_tab": {
+        "corner": 8
+      }
+    }
+  },
+  "font": {
+    "family": "GNU Unifont 16px",
+    "file": "../fonts/unifont-16.0.04.otf",
+    "size": 16,
+    "lineHeight": 20,
+    "license": "../fonts/OFL-Unifont.txt"
+  },
+  "slices": {
+    "dialogue_box": {
+      "textArea": {
+        "x": 18,
+        "y": 12,
+        "w": 572,
+        "h": 68
+      },
+      "alpha": 235
+    },
+    "notice_panel": {
+      "textArea": {
+        "x": 28,
+        "y": 24,
+        "w": 488,
+        "h": 216
+      }
+    },
+    "ending_panel": {
+      "textArea": {
+        "x": 28,
+        "y": 68,
+        "w": 424,
+        "h": 140
+      }
+    },
+    "name_tab": {
+      "textArea": {
+        "x": 12,
+        "y": 5,
+        "w": 120,
+        "h": 18
+      }
+    }
+  },
+  "frames": {
+    "heart_full": {
+      "x": 624,
+      "y": 748,
+      "w": 16,
+      "h": 16
+    },
+    "heart_empty": {
+      "x": 0,
+      "y": 772,
+      "w": 16,
+      "h": 16
+    },
+    "item_cure": {
+      "x": 608,
+      "y": 600,
+      "w": 32,
+      "h": 32
+    },
+    "prompt_key_e": {
+      "x": 576,
+      "y": 748,
+      "w": 24,
+      "h": 24
+    },
+    "prompt_key_j": {
+      "x": 600,
+      "y": 748,
+      "w": 24,
+      "h": 24
+    },
+    "cursor": {
+      "x": 16,
+      "y": 772,
+      "w": 16,
+      "h": 16
+    },
+    "dialogue_box": {
+      "x": 0,
+      "y": 600,
+      "w": 608,
+      "h": 92
+    },
+    "name_tab": {
+      "x": 0,
+      "y": 720,
+      "w": 144,
+      "h": 28
+    },
+    "notice_panel": {
+      "x": 0,
+      "y": 0,
+      "w": 544,
+      "h": 264
+    },
+    "ending_panel": {
+      "x": 0,
+      "y": 264,
+      "w": 480,
+      "h": 240
+    },
+    "choice_hl": {
+      "x": 0,
+      "y": 748,
+      "w": 576,
+      "h": 24
+    },
+    "banner_bg": {
+      "x": 0,
+      "y": 692,
+      "w": 560,
+      "h": 28
+    },
+    "title_logo": {
+      "x": 0,
+      "y": 504,
+      "w": 320,
+      "h": 96
+    }
+  }
+}
