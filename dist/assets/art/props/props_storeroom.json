@@ -1,0 +1,151 @@
+{
+  "image": "props_storeroom.png",
+  "scene": "old_storeroom",
+  "palette": "Apollo-46",
+  "meta": {
+    "scale": 1,
+    "logicalResolution": {
+      "w": 640,
+      "h": 360
+    },
+    "anchor": "bottom-center",
+    "anchorNote": "anchor = (w/2, h) unless noted",
+    "atlasSize": {
+      "w": 512,
+      "h": 152
+    }
+  },
+  "animations": {
+    "brazier_fire": {
+      "frames": [
+        "brazier_fire_0",
+        "brazier_fire_1",
+        "brazier_fire_2",
+        "brazier_fire_3"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "brass_jar": {
+      "frames": [
+        "brass_jar_open",
+        "brass_jar_closed"
+      ],
+      "fps": 0,
+      "loop": false,
+      "note": "two states; open -> closed when lid shuts"
+    },
+    "scorch_wall": {
+      "frames": [
+        "scorch_wall_a",
+        "scorch_wall_b"
+      ],
+      "fps": 0,
+      "loop": false,
+      "note": "two static decals"
+    }
+  },
+  "frames": {
+    "brazier": {
+      "x": 96,
+      "y": 0,
+      "w": 48,
+      "h": 56
+    },
+    "brass_jar_open": {
+      "x": 64,
+      "y": 112,
+      "w": 32,
+      "h": 32
+    },
+    "brass_jar_closed": {
+      "x": 96,
+      "y": 112,
+      "w": 32,
+      "h": 32
+    },
+    "crate_broken": {
+      "x": 208,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "crate_whole": {
+      "x": 256,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "barrel": {
+      "x": 400,
+      "y": 0,
+      "w": 32,
+      "h": 48
+    },
+    "sack": {
+      "x": 128,
+      "y": 112,
+      "w": 32,
+      "h": 32
+    },
+    "shelf_jars": {
+      "x": 0,
+      "y": 0,
+      "w": 96,
+      "h": 112
+    },
+    "herbs_hanging": {
+      "x": 144,
+      "y": 0,
+      "w": 64,
+      "h": 48
+    },
+    "scorch_wall_a": {
+      "x": 304,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "scorch_wall_b": {
+      "x": 352,
+      "y": 0,
+      "w": 48,
+      "h": 48
+    },
+    "floor_debris": {
+      "x": 160,
+      "y": 112,
+      "w": 64,
+      "h": 16
+    },
+    "brazier_fire_0": {
+      "x": 432,
+      "y": 0,
+      "w": 32,
+      "h": 40
+    },
+    "brazier_fire_1": {
+      "x": 464,
+      "y": 0,
+      "w": 32,
+      "h": 40
+    },
+    "brazier_fire_2": {
+      "x": 0,
+      "y": 112,
+      "w": 32,
+      "h": 40
+    },
+    "brazier_fire_3": {
+      "x": 32,
+      "y": 112,
+      "w": 32,
+      "h": 40
+    }
+  },
+  "notes": {
+    "brazier": "48x56, bowl rim y~24; place so feet land on y=256",
+    "brass_jar_open": "32x32, mouth at y~12 for capture animation",
+    "shelf_jars": "96x112, glowing green bottle at bottom-right"
+  }
+}

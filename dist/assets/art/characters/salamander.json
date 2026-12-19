@@ -1,0 +1,156 @@
+{
+  "image": "salamander.png",
+  "meta": {
+    "frameWidth": 32,
+    "frameHeight": 32,
+    "cols": 8,
+    "rows": 2,
+    "anchor": {
+      "x": 16,
+      "y": 32
+    },
+    "anchorNote": "bottom-centre (feet)",
+    "facing": "right",
+    "flipForLeft": true,
+    "palette": "Apollo-46"
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle_0",
+        "idle_1"
+      ],
+      "fps": 4,
+      "loop": true
+    },
+    "hop": {
+      "frames": [
+        "hop_0",
+        "hop_1",
+        "hop_2",
+        "hop_3"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "telegraph": {
+      "frames": [
+        "telegraph_0",
+        "telegraph_1"
+      ],
+      "fps": 4,
+      "loop": true,
+      "note": "hold 0.5s, loop allowed for quiver"
+    },
+    "spit": {
+      "frames": [
+        "spit_0",
+        "spit_1"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "hurt": {
+      "frames": [
+        "hurt_0",
+        "hurt_1"
+      ],
+      "fps": 12,
+      "loop": false
+    },
+    "calm": {
+      "frames": [
+        "calm_0",
+        "calm_1"
+      ],
+      "fps": 3,
+      "loop": true
+    }
+  },
+  "frames": {
+    "idle_0": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "idle_1": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "hop_0": {
+      "x": 64,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "hop_1": {
+      "x": 96,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "hop_2": {
+      "x": 128,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "hop_3": {
+      "x": 160,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "telegraph_0": {
+      "x": 192,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "telegraph_1": {
+      "x": 224,
+      "y": 0,
+      "w": 32,
+      "h": 32
+    },
+    "spit_0": {
+      "x": 0,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "spit_1": {
+      "x": 32,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "hurt_0": {
+      "x": 64,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "hurt_1": {
+      "x": 96,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "calm_0": {
+      "x": 128,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    },
+    "calm_1": {
+      "x": 160,
+      "y": 32,
+      "w": 32,
+      "h": 32
+    }
+  }
+}
