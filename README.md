@@ -47,7 +47,7 @@ npm install
 npm run dev
 ```
 
-开发服务器默认监听 `http://127.0.0.1:5173/`（已在 `vite.config.ts` 固定 host 与端口）。打开首页即进入标题界面，按 `E` / `Enter` 开始。
+开发服务器监听 `0.0.0.0:5173`（本机访问 `http://localhost:5173/`；已在 `vite.config.ts` 固定端口并设置 `allowedHosts: true` 以支持代理域名预览）。打开首页即进入标题界面，按 `E` / `Enter` 开始。
 
 ## 构建
 
