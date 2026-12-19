@@ -1,0 +1,171 @@
+{
+  "image": "margo.png",
+  "meta": {
+    "frameWidth": 32,
+    "frameHeight": 64,
+    "cols": 6,
+    "rows": 3,
+    "anchor": {
+      "x": 16,
+      "y": 64
+    },
+    "anchorNote": "bottom-centre (feet)",
+    "facing": "right",
+    "flipForLeft": true,
+    "palette": "Apollo-46"
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle_0",
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "fps": 5,
+      "loop": true
+    },
+    "talk": {
+      "frames": [
+        "talk_0",
+        "talk_1",
+        "talk_2",
+        "talk_3"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "walk": {
+      "frames": [
+        "walk_0",
+        "walk_1",
+        "walk_2",
+        "walk_3",
+        "walk_4",
+        "walk_5"
+      ],
+      "fps": 10,
+      "loop": true
+    },
+    "action": {
+      "frames": [
+        "action_0",
+        "action_1",
+        "action_2",
+        "action_3"
+      ],
+      "fps": 8,
+      "loop": false
+    }
+  },
+  "frames": {
+    "idle_0": {
+      "x": 0,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "idle_1": {
+      "x": 32,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "idle_2": {
+      "x": 64,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "idle_3": {
+      "x": 96,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "talk_0": {
+      "x": 128,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "talk_1": {
+      "x": 160,
+      "y": 0,
+      "w": 32,
+      "h": 64
+    },
+    "talk_2": {
+      "x": 0,
+      "y": 64,
+      "w": 32,
+      "h": 64
+    },
+    "talk_3": {
+      "x": 32,
+      "y": 64,
+      "w": 32,
+      "h": 64
+    },
+    "walk_0": {
+      "x": 64,
+      "y": 64,
+      "w": 32,
+      "h": 64
+    },
+    "walk_1": {
+      "x": 96,
+      "y": 64,
+      "w": 32,
+      "h": 64
+    },
+    "walk_2": {
+      "x": 128,
+      "y": 64,
+      "w": 32,
+      "h": 64
+    },
+    "walk_3": {
+      "x": 160,
+      "y": 64,
+      "w": 32,
+      "h": 64
+    },
+    "walk_4": {
+      "x": 0,
+      "y": 128,
+      "w": 32,
+      "h": 64
+    },
+    "walk_5": {
+      "x": 32,
+      "y": 128,
+      "w": 32,
+      "h": 64
+    },
+    "action_0": {
+      "x": 64,
+      "y": 128,
+      "w": 32,
+      "h": 64
+    },
+    "action_1": {
+      "x": 96,
+      "y": 128,
+      "w": 32,
+      "h": 64
+    },
+    "action_2": {
+      "x": 128,
+      "y": 128,
+      "w": 32,
+      "h": 64
+    },
+    "action_3": {
+      "x": 160,
+      "y": 128,
+      "w": 32,
+      "h": 64
+    }
+  }
+}

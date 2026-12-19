@@ -1,0 +1,21 @@
+{
+  "name": "hpworld",
+  "version": "0.1.0",
+  "private": true,
+  "description": "个人哈利波特同人横版像素游戏（Phaser 4 + TypeScript + Vite）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "prepare:art": "node scripts/prepare-art.mjs"
+  },
+  "dependencies": {
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
+  }
+}

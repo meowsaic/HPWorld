@@ -1,0 +1,232 @@
+{
+  "image": "props_commonroom.png",
+  "scene": "common_room",
+  "palette": "Apollo-46",
+  "meta": {
+    "scale": 1,
+    "logicalResolution": {
+      "w": 640,
+      "h": 360
+    },
+    "anchor": "bottom-center",
+    "anchorNote": "anchor = (w/2, h) unless noted",
+    "atlasSize": {
+      "w": 512,
+      "h": 360
+    }
+  },
+  "animations": {
+    "fire": {
+      "frames": [
+        "fire_0",
+        "fire_1",
+        "fire_2",
+        "fire_3"
+      ],
+      "fps": 8,
+      "loop": true
+    },
+    "lake_view": {
+      "frames": [
+        "lake_view_0",
+        "lake_view_1",
+        "lake_view_2",
+        "lake_view_3"
+      ],
+      "fps": 2,
+      "loop": true
+    },
+    "squid": {
+      "frames": [
+        "squid_0",
+        "squid_1"
+      ],
+      "fps": 1,
+      "loop": true,
+      "note": "low-frequency pass; alpha ~215"
+    },
+    "lamp_green": {
+      "frames": [
+        "lamp_green_0",
+        "lamp_green_1"
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "armchair": {
+      "frames": [
+        "armchair_a",
+        "armchair_b"
+      ],
+      "fps": 0,
+      "loop": false,
+      "note": "two static variants, left/right"
+    },
+    "tapestry": {
+      "frames": [
+        "tapestry_a",
+        "tapestry_b"
+      ],
+      "fps": 0,
+      "loop": false,
+      "note": "two static tapestries; add subtle engine sway if desired"
+    }
+  },
+  "frames": {
+    "fireplace_mantel": {
+      "x": 80,
+      "y": 136,
+      "w": 128,
+      "h": 96
+    },
+    "armchair_a": {
+      "x": 192,
+      "y": 256,
+      "w": 48,
+      "h": 56
+    },
+    "armchair_b": {
+      "x": 240,
+      "y": 256,
+      "w": 48,
+      "h": 56
+    },
+    "sofa_a": {
+      "x": 32,
+      "y": 312,
+      "w": 96,
+      "h": 40
+    },
+    "sofa_b": {
+      "x": 128,
+      "y": 312,
+      "w": 64,
+      "h": 40
+    },
+    "table_chess": {
+      "x": 352,
+      "y": 256,
+      "w": 64,
+      "h": 48
+    },
+    "tapestry_a": {
+      "x": 208,
+      "y": 136,
+      "w": 64,
+      "h": 96
+    },
+    "tapestry_b": {
+      "x": 272,
+      "y": 136,
+      "w": 48,
+      "h": 96
+    },
+    "window_frame": {
+      "x": 0,
+      "y": 0,
+      "w": 96,
+      "h": 136
+    },
+    "noticeboard": {
+      "x": 128,
+      "y": 256,
+      "w": 64,
+      "h": 56
+    },
+    "lamp_green_0": {
+      "x": 288,
+      "y": 256,
+      "w": 32,
+      "h": 56
+    },
+    "lamp_green_1": {
+      "x": 320,
+      "y": 256,
+      "w": 32,
+      "h": 56
+    },
+    "skull_shelf": {
+      "x": 192,
+      "y": 312,
+      "w": 64,
+      "h": 32
+    },
+    "dorm_arch": {
+      "x": 96,
+      "y": 0,
+      "w": 96,
+      "h": 128
+    },
+    "entry_wall_open": {
+      "x": 192,
+      "y": 0,
+      "w": 64,
+      "h": 128
+    },
+    "squid_0": {
+      "x": 320,
+      "y": 136,
+      "w": 128,
+      "h": 56
+    },
+    "squid_1": {
+      "x": 0,
+      "y": 256,
+      "w": 128,
+      "h": 56
+    },
+    "fire_0": {
+      "x": 416,
+      "y": 256,
+      "w": 32,
+      "h": 48
+    },
+    "lake_view_0": {
+      "x": 256,
+      "y": 0,
+      "w": 80,
+      "h": 120
+    },
+    "fire_1": {
+      "x": 448,
+      "y": 256,
+      "w": 32,
+      "h": 48
+    },
+    "lake_view_1": {
+      "x": 336,
+      "y": 0,
+      "w": 80,
+      "h": 120
+    },
+    "fire_2": {
+      "x": 480,
+      "y": 256,
+      "w": 32,
+      "h": 48
+    },
+    "lake_view_2": {
+      "x": 416,
+      "y": 0,
+      "w": 80,
+      "h": 120
+    },
+    "fire_3": {
+      "x": 0,
+      "y": 312,
+      "w": 32,
+      "h": 48
+    },
+    "lake_view_3": {
+      "x": 0,
+      "y": 136,
+      "w": 80,
+      "h": 120
+    }
+  },
+  "notes": {
+    "window_frame": "96x136, transparent opening = 80x120 at (8,8) for lake_view_*",
+    "fireplace_mantel": "128x96, firebox opening x 32..95 y 29..91 for fire_*",
+    "squid": "128x56, body alpha ~215 (semi-transparent silhouette), draw behind window glass"
+  }
+}
